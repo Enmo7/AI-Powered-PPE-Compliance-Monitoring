@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Safety Kit Monitor</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <div class="sidebar">
+        <h2>PPE Monitor</h2>
+        <p>AI-Powered Compliance Monitoring for Industrial Environments.</p>
+        <p style="font-size: 12px; color: #888; margin-top: auto;">System Status: <span style="color: var(--safe-green);">Online</span></p>
+    </div>
+
+    <div class="main-content">
+        <div class="header">
+            <h1>Safety Kit Detection Dashboard</h1>
+        </div>
+
+        <label for="imageInput">
+            <div class="upload-area" id="drop-zone">
+                <h3 style="margin:0;">Click to upload or drag & drop an image</h3>
+                <form id="uploadForm">
+                    <input type="file" id="imageInput" accept="image/*" required>
+                    <button type="submit" class="btn" id="analyzeBtn">Analyze Image</button>
+                </form>
+            </div>
+        </label>
+
+        <div class="loader" id="loader">Processing Image with AI Model...</div>
+
+        <div class="results-container" id="resultsContainer">
+            <div class="image-preview">
+                <h3>Detection Result</h3>
+                <img id="resultImage" src="" alt="Processed Image">
+            </div>
+            
+            <div class="stats-panel">
+                <h3>Detection Statistics</h3>
+                <div id="statsBox"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
