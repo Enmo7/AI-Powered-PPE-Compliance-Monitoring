@@ -11,11 +11,16 @@ An **AI-powered Personal Protective Equipment (PPE) detection system** built for
 
 ## 📸 Demo
 
-| Training Batches | Validation Predictions |
-|:---:|:---:|
-| ![train](https://i.imgur.com/placeholder1.png) | ![val](https://i.imgur.com/placeholder2.png) |
+![val_batch2_pred](https://github.com/user-attachments/assets/f09bc04c-0caa-4be9-8992-699567a9ebd5)
+![val_batch2_pred (1)](https://github.com/user-attachments/assets/82a1c397-5b51-4aa5-8df5-83daa520c972)
+![val_batch2_labels](https://github.com/user-attachments/assets/3aea8414-528d-44a2-a4e7-747f8b1dbd3c)
+![val_batch1_pred](https://github.com/user-attachments/assets/5cc05f51-0100-40d5-8129-aaae63c92fd7)
+![val_batch1_labels](https://github.com/user-attachments/assets/a28999bc-3780-4325-bcbb-c18b3f5e99d4)
+![val_batch0_labels](https://github.com/user-attachments/assets/5df6cd83-3d11-48b2-a4ea-bb7818e60978)
+![train_batch2](https://github.com/user-attachments/assets/7a4c7e98-6b98-4fd8-aecc-125c5768661d)
+![train_batch1](https://github.com/user-attachments/assets/1c8b8160-3440-4e54-9c19-be0433a8b433)
+![train_batch0](https://github.com/user-attachments/assets/d812f1fb-ee5a-4b57-8049-9a522e2dc2b8)
 
-> Upload any construction site image through the dashboard and get real-time PPE compliance analysis in seconds.
 
 ---
 
@@ -190,23 +195,3 @@ Body: image (file)
 - [ ] Confidence threshold slider in the UI
 - [ ] REST API authentication for production deployment
 - [ ] Docker containerization
-
----
-
-## 🤝 Contributing
-
-Contributions are welcome! Please open an issue first to discuss what you'd like to change. Pull requests should target the `dev` branch.
-
----
-
-## 📄 License
-
-This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
-
----
-
-## 🙏 Acknowledgements
-
-- [Ultralytics YOLOv8](https://github.com/ultralytics/ultralytics) for the detection framework
-- The open-source construction safety community for dataset inspiration
-- All contributors who helped curate and label the dataset
