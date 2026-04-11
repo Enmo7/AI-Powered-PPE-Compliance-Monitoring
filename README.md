@@ -1,11 +1,11 @@
 # 🦺 AI Safety Kit Monitor — PPE Compliance Detection System
 
 ![Python](https://img.shields.io/badge/Python-3.8+-blue?style=flat-square&logo=python)
-![YOLOv8](https://img.shields.io/badge/YOLOv8-Ultralytics-orange?style=flat-square)
+![YOLOv12](https://img.shields.io/badge/YOLOv12-Ultralytics-orange?style=flat-square)
 ![Flask](https://img.shields.io/badge/Flask-2.x-lightgrey?style=flat-square&logo=flask)
 ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
 
-An **AI-powered Personal Protective Equipment (PPE) detection system** built for real-time safety compliance monitoring on construction sites. The system leverages a custom-trained **YOLOv8** model to detect both the presence and absence of critical safety gear, providing instant visual feedback through a modern web dashboard.
+An **AI-powered Personal Protective Equipment (PPE) detection system** built for real-time safety compliance monitoring on construction sites. The system leverages a custom-trained **YOLOv12** model to detect both the presence and absence of critical safety gear, providing instant visual feedback through a modern web dashboard.
 
 ---
 
@@ -55,7 +55,7 @@ An **AI-powered Personal Protective Equipment (PPE) detection system** built for
 
 ## 🧠 Model Performance
 
-The YOLOv8 model was trained for **20 epochs** on a curated construction site dataset.
+The YOLOv12 model was trained for **20 epochs** on a curated construction site dataset.
 
 | Metric | Final Value |
 |--------|-------------|
@@ -86,7 +86,7 @@ The dataset was manually curated to address a key challenge: finding images wher
 
 ```
 ├── app.py                  # Flask backend — inference endpoint
-├── best.pt                 # Trained YOLOv8 weights (place here)
+├── best.pt                 # Trained YOLOv12 weights (place here)
 ├── templates/
 │   └── index.html          # Main dashboard HTML
 ├── static/
@@ -152,7 +152,7 @@ The dashboard will be available at: **`http://localhost:5000`**
 
 ### `POST /detect`
 
-Runs YOLOv8 inference on an uploaded image.
+Runs YOLOv12 inference on an uploaded image.
 
 **Request:**
 ```
@@ -178,7 +178,7 @@ Body: image (file)
 
 | Layer | Technology |
 |-------|-----------|
-| Object Detection | YOLOv8 (Ultralytics) |
+| Object Detection | YOLOv12 (Ultralytics) |
 | Backend | Flask (Python) |
 | Image Processing | OpenCV, NumPy |
 | Frontend | HTML5, CSS3, Vanilla JavaScript |
